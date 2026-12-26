@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1b2a6b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐐</text></svg>">
+<title>НОВОГОДНЯЯ КОЗО-РУЛЕТКА 2027 — крути рога, лови удачу!</title>
+<style>
+:root{
+ --night:#141a4a;--night2:#23307a;--red:#e63946;--red2:#b71f2e;--green:#1f9d55;--green2:#13703b;
+ --gold:#ffd23f;--gold2:#f4a300;--cream:#fff7e6;--ink:#2b2350;--orange:#ff9f1c;--pink:#ff6fae;
+ --fun:"Comic Sans MS","Comic Relief","Balsamiq Sans","Trebuchet MS",system-ui,sans-serif;
+ --round:"Nunito","Trebuchet MS",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:var(--round);overflow-x:hidden;
+ background:
+  radial-gradient(circle at 12% 18%,#ff6fae33 0 0,transparent 26%),
+  radial-gradient(circle at 88% 30%,#ffd23f2e 0 0,transparent 24%),
+  radial-gradient(ellipse at 50% 0%,#31439c 0,#1d2666 45%,#0e1238 100%);
+}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.55;
+ background-image:radial-gradient(#ffffff55 1.2px,transparent 1.6px),radial-gradient(#ffd23f44 1px,transparent 1.4px);
+ background-size:46px 46px,73px 73px;background-position:0 0,23px 31px}
+button,input{font-family:inherit}
+button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+/* Гирлянда */
+.garland{position:fixed;top:0;left:0;right:0;height:54px;z-index:5;pointer-events:none;overflow:hidden}
+.garland svg{position:absolute;top:0;left:0;width:100%;height:54px}
+.bulb{position:absolute;top:0;width:16px;height:22px;border-radius:50% 50% 45% 45%;transform-origin:50% 0;animation:swing 3.2s ease-in-out infinite alternate}
+.bulb:before{content:"";position:absolute;top:-5px;left:5px;width:6px;height:6px;background:#2b2b2b;border-radius:2px}
+.bulb:after{content:"";position:absolute;inset:-7px;border-radius:50%;background:inherit;filter:blur(7px);opacity:.75;z-index:-1}
+.bulb{animation:swing 3.2s ease-in-out infinite alternate,blink 1.2s steps(2,end) infinite}
+@keyframes swing{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+@keyframes blink{50%{filter:brightness(.55) saturate(.7)}}
+
+.snow{position:fixed;inset:0;pointer-events:none;z-index:3;overflow:hidden}
+.flake{position:absolute;top:-30px;color:#fff;opacity:.85;animation:fall linear infinite;text-shadow:0 0 8px #fff}
+.flake.treat{text-shadow:none;filter:drop-shadow(0 2px 2px #0004)}
+@keyframes fall{to{transform:translateY(112vh) translateX(var(--dx,40px)) rotate(360deg)}}
+
+.wrap{position:relative;z-index:4;max-width:1120px;margin:auto;padding:62px 18px 150px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-family:var(--fun);font-size:14px;letter-spacing:1px;color:#fff;font-weight:bold;background:#ffffff1a;border:2px dashed #ffd23f;padding:8px 14px;border-radius:30px;transform:rotate(-2deg)}
+.sound{font-family:var(--fun);border:0;background:linear-gradient(180deg,#fff,#ffe7b0);color:#7a1d2b;padding:11px 18px;border-radius:30px;cursor:pointer;font-weight:bold;font-size:15px;box-shadow:0 5px 0 #c98a1b,0 9px 16px #0004;transition:transform .12s}
+.sound:hover{transform:translateY(-2px) rotate(-2deg)}
+.sound:active{transform:translateY(3px);box-shadow:0 2px 0 #c98a1b}
+.sound[aria-pressed="true"]{background:linear-gradient(180deg,#7dffb0,#2fc46f);color:#0b3d22;box-shadow:0 5px 0 #13703b,0 9px 16px #0004}
+.sound .eq{display:inline-flex;gap:2px;align-items:flex-end;height:14px;margin-left:6px;vertical-align:-2px}
+.sound .eq i{width:3px;background:currentColor;border-radius:2px;height:5px}
+.sound[aria-pressed="true"] .eq i{animation:eq .6s ease-in-out infinite alternate}
+.sound .eq i:nth-child(2){animation-delay:-.2s}.sound .eq i:nth-child(3){animation-delay:-.4s}
+@keyframes eq{to{height:14px}}
+
+/* Шапка */
+.hero{display:grid;grid-template-columns:1.25fr .9fr;align-items:center;gap:10px;padding:18px 0 6px}
+.hero-text{text-align:center}
+.eyebrow{display:inline-block;font-family:var(--fun);color:#3a2200;background:var(--gold);padding:6px 16px;border-radius:20px;font-size:14px;transform:rotate(-3deg);box-shadow:0 4px 0 #b87700}
+h1{font-family:var(--fun);font-size:clamp(38px,6.6vw,78px);line-height:.95;margin:18px 0 10px;font-weight:900;letter-spacing:1px;line-height:1.12}
+h1 .l1{display:block;color:#fff;text-shadow:3px 3px 0 #e63946,6px 6px 0 #8f1422,0 10px 24px #0007;transform:rotate(-2deg)}
+h1 .l2{display:inline-block;color:var(--gold);text-shadow:3px 3px 0 #b71f2e,6px 6px 0 #6e0f1a,0 10px 24px #0007;transform:rotate(1.5deg)}
+h1 .yr{display:inline-block;color:#fff;background:var(--green);border:3px solid #fff;border-radius:18px;padding:2px 12px;font-size:.55em;vertical-align:middle;transform:rotate(6deg);box-shadow:0 5px 0 var(--green2);margin-left:6px}
+.subtitle{font-size:clamp(15px,2.2vw,20px);color:#fff3d6;margin:14px auto 0;max-width:560px;line-height:1.45}
+.subtitle b{color:var(--gold)}
+
+.mascot{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-height:300px}
+.mascot svg{width:min(100%,290px);height:auto;overflow:visible;filter:drop-shadow(0 14px 12px #0006);animation:bob 3.4s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes bob{50%{transform:translateY(-8px) rotate(2deg)}}
+.bubble{position:relative;font-family:var(--fun);background:#fff;color:#2b2350;border:3px solid #2b2350;border-radius:22px;padding:10px 16px;font-size:16px;font-weight:bold;max-width:280px;text-align:center;box-shadow:4px 5px 0 #0003;margin-bottom:6px;z-index:2;transition:transform .25s}
+.bubble:after{content:"";position:absolute;bottom:-16px;left:58%;width:22px;height:22px;background:#fff;border-right:3px solid #2b2350;border-bottom:3px solid #2b2350;transform:rotate(45deg) skew(8deg,8deg)}
+.bubble.pop{animation:bubblePop .35s ease}
+@keyframes bubblePop{0%{transform:scale(.6) rotate(-6deg)}70%{transform:scale(1.08) rotate(2deg)}100%{transform:scale(1)}}
+.mascot.spinning svg{animation:goatShake .28s ease-in-out infinite}
+@keyframes goatShake{0%,100%{transform:rotate(-5deg) translateY(0)}50%{transform:rotate(5deg) translateY(-6px)}}
+.mascot.win svg{animation:goatJump .55s ease-in-out 3}
+@keyframes goatJump{0%,100%{transform:translateY(0) scale(1,1)}40%{transform:translateY(-34px) rotate(-6deg) scale(.97,1.04)}60%{transform:translateY(-34px) rotate(6deg)}}
+.mascot .eyes-spin{display:none}
+.mascot.spinning .eyes-normal{display:none}
+.mascot.spinning .eyes-spin{display:block}
+.ear{transform-box:view-box;transform-origin:center}
+.mascot.win .ear{animation:earWiggle .3s ease-in-out 6 alternate}
+@keyframes earWiggle{to{transform:rotate(14deg)}}
+
+/* Панель-леденец */
+.panel{position:relative;max-width:900px;margin:26px auto 0;background:
+  repeating-linear-gradient(135deg,#fff8ea 0 26px,#fff1d6 26px 52px);
+ color:var(--ink);border:5px solid #fff;border-radius:34px;padding:clamp(16px,4vw,32px);
+ box-shadow:0 0 0 6px var(--red),0 0 0 11px #fff,0 0 0 15px var(--green),0 26px 60px #0007}
+.panel:before,.panel:after{position:absolute;font-size:44px;top:-30px;filter:drop-shadow(0 4px 3px #0005)}
+.panel:before{content:"🍬";left:22px;transform:rotate(-20deg)}
+.panel:after{content:"🍊";right:22px;transform:rotate(15deg)}
+.name-wrap{max-width:440px;margin:6px auto 18px;text-align:left}
+label{display:block;font-family:var(--fun);font-size:15px;font-weight:bold;color:#7a1d2b;margin:0 0 7px 6px}
+input{width:100%;padding:14px 18px;border:3px solid #f0b84a;border-radius:18px;background:#fffdf7;font-size:17px;color:#27372e;outline:none;box-shadow:inset 0 3px 0 #0000000d,0 4px 0 #e0a12e55}
+input:focus{border-color:var(--red);box-shadow:0 0 0 4px #e6394633}
+.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:8px 0 20px}
+.tab{font-family:var(--fun);border:3px solid #fff;background:#fff;color:#5a2a3a;border-radius:30px;padding:11px 18px;font-weight:bold;font-size:16px;cursor:pointer;transition:.18s;box-shadow:0 5px 0 #d9b98a,0 8px 14px #0002}
+.tab:hover{transform:translateY(-2px) rotate(-1deg)}
+.tab.active{background:linear-gradient(180deg,#ff5a67,var(--red2));color:#fff;border-color:#fff;box-shadow:0 5px 0 #7a1220,0 8px 14px #0003;transform:rotate(-1.5deg) scale(1.04)}
+.game{display:grid;grid-template-columns:minmax(240px,1.05fr) minmax(230px,1fr);align-items:center;gap:22px}
+.wheel-area{position:relative;width:min(100%,380px);margin:auto;aspect-ratio:1}
+.wheel-area:before{content:"";position:absolute;inset:-14px;border-radius:50%;background:repeating-conic-gradient(#ffd23f 0 6deg,#e63946 6deg 12deg);z-index:0;box-shadow:0 14px 30px #0005}
+.wheel-area.spinning:before{animation:ringSpin 1.2s linear infinite}
+@keyframes ringSpin{to{transform:rotate(360deg)}}
+.lights{position:absolute;inset:-14px;z-index:1;pointer-events:none}
+.lights i{position:absolute;left:50%;top:50%;width:11px;height:11px;margin:-5.5px;border-radius:50%;background:#fffbe0;box-shadow:0 0 8px 3px #fff3a8;animation:lightBlink .8s ease-in-out infinite alternate}
+.pointer{position:absolute;z-index:5;top:-50px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;line-height:1;filter:drop-shadow(0 3px 2px #0006);transform-origin:50% 0}
+.pointer-hat{font-size:34px;line-height:1}
+.pointer-tip{width:0;height:0;border-left:13px solid transparent;border-right:13px solid transparent;border-top:22px solid #e63946;margin-top:-4px}
+.wheel-area{margin-top:34px!important}
+.wheel-area.spinning .pointer{animation:pointerTick .18s ease-in-out infinite alternate}
+@keyframes pointerTick{to{transform:translateX(-50%) rotate(10deg)}}
+#wheel{position:relative;z-index:2;width:100%;height:100%;border-radius:50%}
+.wheel-center{position:absolute;z-index:3;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#ffe08a 60%,#f4a300);border:5px solid #fff;display:grid;place-items:center;font-size:36px;box-shadow:0 0 0 4px #b71f2e,0 4px 10px #0005}
+.controls{text-align:center}
+.controls h2{font-family:var(--fun);font-size:clamp(22px,3vw,28px);color:#b71f2e;margin:0 0 8px;text-shadow:2px 2px 0 #ffd9a0}
+.controls p{color:#4a3f6b;line-height:1.5;margin:0 auto 18px;max-width:330px;font-size:16px}
+.spin{font-family:var(--fun);border:4px solid #fff;border-radius:60px;padding:18px 34px;background:linear-gradient(180deg,#3fd17a 0,#1f9d55 55%,#16803f 100%);color:#fff;font-size:clamp(19px,2.6vw,24px);font-weight:900;letter-spacing:1px;cursor:pointer;box-shadow:0 9px 0 #0d5a2e,0 16px 26px #0004,inset 0 4px 0 #ffffff55;transition:transform .12s,filter .12s;text-shadow:2px 2px 0 #0d5a2e;animation:btnPulse 1.8s ease-in-out infinite}
+.spin:hover{filter:brightness(1.08);transform:translateY(-3px) rotate(-1deg)}
+.spin:active{transform:translateY(6px);box-shadow:0 3px 0 #0d5a2e}
+.spin:disabled{opacity:.75;cursor:wait;transform:none;animation:none}
+@keyframes btnPulse{50%{transform:scale(1.045)}}
+.hint{font-size:13px!important;color:#6b5f8a!important;margin-top:16px!important;font-style:italic}
+
+.result{display:none;position:relative;margin:28px auto 0;max-width:700px;padding:24px 24px 22px;border-radius:26px;background:linear-gradient(160deg,#fffdf5,#fff0cf);color:var(--ink);border:4px dashed var(--red);box-shadow:0 14px 34px #0004;text-align:center;animation:pop .55s cubic-bezier(.2,1.4,.4,1)}
+.result.show{display:block}
+.result:before{content:"🎀";position:absolute;top:-30px;left:50%;transform:translateX(-50%);font-size:46px}
+@keyframes pop{from{opacity:0;transform:scale(.7) rotate(-4deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+.result .tag{display:inline-block;font-family:var(--fun);font-size:13px;letter-spacing:1px;color:#fff;background:var(--green);padding:5px 14px;border-radius:20px;margin-top:8px}
+.result h3{font-family:var(--fun);font-size:clamp(22px,3.4vw,30px);margin:12px 0 8px;color:#b71f2e}
+.result p{font-size:clamp(17px,2.4vw,20px);line-height:1.5;margin:0}
+.result-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.small-btn{font-family:var(--fun);border:0;background:linear-gradient(180deg,#ffe27a,var(--gold2));color:#4a2a00;padding:11px 18px;border-radius:25px;cursor:pointer;font-weight:bold;font-size:15px;box-shadow:0 5px 0 #b87700}
+.small-btn:active{transform:translateY(3px);box-shadow:0 2px 0 #b87700}
+#againBtn{background:linear-gradient(180deg,#ff7a85,var(--red2));color:#fff;box-shadow:0 5px 0 #7a1220}
+#againBtn:active{box-shadow:0 2px 0 #7a1220}
+
+.footer{text-align:center;color:#ffe9c2;font-size:14px;margin:30px 0 0;line-height:1.7}
+.footer strong{font-family:var(--fun);color:var(--gold)}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#fff;color:#2b2350;border:3px solid #2b2350;padding:11px 18px;border-radius:30px;box-shadow:4px 5px 0 #0004;z-index:9;display:none;font-family:var(--fun);font-size:14px;max-width:90vw;text-align:center}
+.confetti{position:fixed;top:-20px;z-index:2;pointer-events:none;animation:confettiFall linear forwards}
+.confetti.rect{width:10px;height:15px;border-radius:2px}
+.confetti.emoji{font-size:22px;line-height:1}
+@keyframes confettiFall{to{transform:translateY(112vh) translateX(var(--dx,0px)) rotate(var(--rot,720deg));opacity:.15}}
+#fireworks{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:6}
+
+@media(max-width:760px){
+ .hero{grid-template-columns:1fr;padding-top:8px}
+ .mascot{min-height:0;flex-direction:row;justify-content:center;align-items:flex-end;gap:4px;margin-top:6px}
+ .mascot svg{width:min(52vw,210px);order:2}
+ .bubble{order:1;max-width:46vw;font-size:14px;margin-bottom:60px}
+ .bubble:after{bottom:18px;left:auto;right:-14px;transform:rotate(-45deg)}
+ .game{grid-template-columns:1fr}
+ .wheel-area{width:min(74vw,330px)}
+ .panel{border-radius:26px;margin-top:22px}
+ .panel:before,.panel:after{font-size:34px;top:-24px}
+ .top{justify-content:center}
+ .wrap{padding-top:56px}
+ h1{font-size:clamp(28px,8.6vw,46px)}
+ h1 .l1,h1 .l2{white-space:nowrap}
+ .wheel-area{margin-top:30px!important}
+}
+@media(max-width:420px){
+ .tab{font-size:14px;padding:10px 13px}
+ .spin{padding:16px 22px}
+}
+
+/* Живая коза-бегунья */
+#goat-runner{position:fixed;left:-185px;bottom:8px;width:140px;height:156px;z-index:2;pointer-events:none;animation:goatRun 26s linear infinite;filter:drop-shadow(0 8px 7px #0006)}
+#goat-runner svg{width:100%;height:100%;overflow:visible;animation:goatHop .42s ease-in-out infinite}
+#goat-runner .goat-leg{transform-box:fill-box;transform-origin:top center;animation:goatLeg .42s ease-in-out infinite alternate}
+#goat-runner .goat-leg:nth-of-type(even){animation-delay:-.21s}
+@keyframes goatRun{0%{left:-185px;transform:scaleX(1)}49%{left:calc(100vw - 18px);transform:scaleX(1)}50%{left:calc(100vw - 18px);transform:scaleX(-1)}99%{left:-185px;transform:scaleX(-1)}100%{left:-185px;transform:scaleX(1)}}
+@keyframes goatHop{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-13px) rotate(2deg)}}
+@keyframes goatLeg{from{transform:rotate(-15deg)}to{transform:rotate(15deg)}}
+@media(max-width:600px){#goat-runner{width:96px;height:108px;bottom:4px;animation-duration:20s}}
+
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+ .snow,.confetti,#fireworks{display:none!important}
+ #goat-runner{left:auto;right:8px;bottom:8px}
+ .bulb{filter:none}
+}
+
+/* Подпись разработчиков */
+.credits{display:inline-block;margin:18px auto 6px;padding:14px 28px;border-radius:22px;background:linear-gradient(180deg,#fff6d8,#ffd76a);border:4px dashed #d62839;box-shadow:0 8px 0 #a4161a,0 14px 30px #0007;color:#8b1020;font-family:var(--fun);font-size:clamp(20px,3.4vw,34px);line-height:1.25;letter-spacing:.5px;transform:rotate(-1.5deg);animation:creditsGlow 1.8s ease-in-out infinite}
+.credits .credits-label{display:block;font-size:.62em;color:#1f6b3a;letter-spacing:2px;text-transform:uppercase}
+.credits .credits-name{display:block;text-shadow:2px 2px 0 #fff}
+@keyframes creditsGlow{0%,100%{box-shadow:0 8px 0 #a4161a,0 14px 30px #0007,0 0 0 0 #ffd76a00}50%{box-shadow:0 8px 0 #a4161a,0 14px 30px #0007,0 0 26px 6px #ffd76acc}}
+@media(prefers-reduced-motion:reduce){.credits{animation:none}}
+</style>
+</head>
+<body>
+<div class="garland" id="garland" aria-hidden="true"><svg viewBox="0 0 1000 54" preserveAspectRatio="none"><path d="M0 6 Q 62 40 125 8 T 250 8 T 375 8 T 500 8 T 625 8 T 750 8 T 875 8 T 1000 6" fill="none" stroke="#1d5a34" stroke-width="4"/></svg></div>
+<div class="snow" id="snow"></div>
+<canvas id="fireworks" aria-hidden="true"></canvas>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">🐐 НОВОГОДНЕЕ КОЗО-ГАДАНИЕ 🎄</div>
+    <button class="sound" id="musicBtn" type="button" aria-pressed="false">♫ Включить музыку</button>
+    <audio id="bgMusic" src="newyear-music.wav" preload="auto" loop></audio>
+    <audio id="spinSound" src="goat-bleat.wav" preload="auto"></audio>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <div class="eyebrow">🎉 Год Козы уже скачет к нам! 🎉</div>
+      <h1><span class="l1">НОВОГОДНЯЯ</span><span class="l2">КОЗО-РУЛЕТКА</span> <span class="yr">2027</span></h1>
+      <p class="subtitle">Крути рога — лови удачу! Коза надела шапку Санты, съела три мандарина и <b>лично</b> приготовила тебе поздравление, предсказание или подарок другу.</p>
+    </div>
+    <div class="mascot" id="mascot">
+      <div class="bubble" id="goatBubble" aria-live="polite">Привет! Я коза-предсказательница. Жми «Крутить»! 🐐</div>
+      <svg viewBox="0 0 260 280" role="img" aria-label="Мультяшная коза в шапке Санты">
+        <!-- ноги -->
+        <g stroke="#c9a27a" stroke-width="12" stroke-linecap="round">
+          <path d="M92 225 L88 262"/><path d="M118 230 L120 264"/><path d="M150 230 L150 264"/><path d="M176 225 L182 262"/>
+        </g>
+        <g fill="#3b2a22"><ellipse cx="87" cy="264" rx="10" ry="6"/><ellipse cx="121" cy="266" rx="10" ry="6"/><ellipse cx="151" cy="266" rx="10" ry="6"/><ellipse cx="183" cy="264" rx="10" ry="6"/></g>
+        <!-- тело -->
+        <ellipse cx="134" cy="205" rx="78" ry="46" fill="#f7ead6" stroke="#c9a27a" stroke-width="4"/>
+        <!-- шарф -->
+        <path d="M84 176 Q134 200 184 176 L188 192 Q134 216 80 192 Z" fill="#e63946" stroke="#9c1c28" stroke-width="3"/>
+        <path d="M160 190 L172 240 L150 236 L146 196 Z" fill="#e63946" stroke="#9c1c28" stroke-width="3"/>
+        <path d="M150 214 L170 218 M149 228 L171 232" stroke="#fff" stroke-width="4"/>
+        <!-- хвост -->
+        <path d="M208 190 Q232 176 222 200 Q214 206 206 200" fill="#f7ead6" stroke="#c9a27a" stroke-width="3"/>
+        <!-- уши -->
+        <ellipse class="ear" cx="70" cy="124" rx="28" ry="12" fill="#f7ead6" stroke="#c9a27a" stroke-width="4" transform="rotate(-28 70 124)"/>
+        <ellipse class="ear" cx="68" cy="124" rx="16" ry="5" fill="#f4b8c4" transform="rotate(-28 68 124)"/>
+        <ellipse class="ear" cx="190" cy="124" rx="28" ry="12" fill="#f7ead6" stroke="#c9a27a" stroke-width="4" transform="rotate(28 190 124)"/>
+        <ellipse class="ear" cx="192" cy="124" rx="16" ry="5" fill="#f4b8c4" transform="rotate(28 192 124)"/>
+        <!-- рога -->
+        <path d="M104 70 Q92 34 112 22 Q104 48 118 66 Z" fill="#b98a55" stroke="#8a6236" stroke-width="3"/>
+        <path d="M156 70 Q168 34 148 22 Q156 48 142 66 Z" fill="#b98a55" stroke="#8a6236" stroke-width="3"/>
+        <!-- голова -->
+        <ellipse cx="130" cy="122" rx="56" ry="52" fill="#f7ead6" stroke="#c9a27a" stroke-width="4"/>
+        <ellipse cx="130" cy="150" rx="34" ry="24" fill="#fff6ea"/>
+        <!-- щёки -->
+        <ellipse cx="90" cy="138" rx="11" ry="7" fill="#ff9fb5" opacity=".8"/>
+        <ellipse cx="170" cy="138" rx="11" ry="7" fill="#ff9fb5" opacity=".8"/>
+        <!-- глаза обычные -->
+        <g class="eyes-normal">
+          <ellipse cx="108" cy="118" rx="11" ry="13" fill="#fff" stroke="#3b2a22" stroke-width="2"/>
+          <ellipse cx="152" cy="118" rx="11" ry="13" fill="#fff" stroke="#3b2a22" stroke-width="2"/>
+          <g class="pupils"><circle cx="110" cy="120" r="6.5" fill="#2a1d16"/><circle cx="154" cy="120" r="6.5" fill="#2a1d16"/>
+          <circle cx="112" cy="117" r="2.3" fill="#fff"/><circle cx="156" cy="117" r="2.3" fill="#fff"/></g>
+          <rect class="lids" x="95" y="104" width="26" height="0" fill="#f7ead6"/>
+          <rect class="lids" x="139" y="104" width="26" height="0" fill="#f7ead6"/>
+        </g>
+        <!-- глаза-спиральки при вращении -->
+        <g class="eyes-spin" fill="none" stroke="#2a1d16" stroke-width="3" stroke-linecap="round">
+          <path d="M108 118 m0 -9 a9 9 0 1 1 -9 9 a6 6 0 1 1 6 -6 a3 3 0 1 1 -3 3"/>
+          <path d="M152 118 m0 -9 a9 9 0 1 1 -9 9 a6 6 0 1 1 6 -6 a3 3 0 1 1 -3 3"/>
+        </g>
+        <!-- нос и рот -->
+        <ellipse cx="130" cy="146" rx="7" ry="5" fill="#d98a8a"/>
+        <g id="mascotMouth"><path d="M116 158 Q130 172 144 158" fill="none" stroke="#3b2a22" stroke-width="3.5" stroke-linecap="round"/></g>
+        <!-- бородка -->
+        <path d="M122 170 Q130 196 138 170 Q134 178 130 176 Q126 178 122 170" fill="#efe0c8" stroke="#c9a27a" stroke-width="2"/>
+        <!-- шапка Санты -->
+        <g transform="rotate(-8 130 70)">
+          <path d="M80 78 Q86 20 150 18 Q196 22 206 62 Q214 78 196 80 Z" fill="#e63946" stroke="#9c1c28" stroke-width="3"/>
+          <path d="M150 18 Q196 22 206 62" fill="none" stroke="#ffffff55" stroke-width="5"/>
+          <rect x="74" y="70" width="128" height="20" rx="10" fill="#fff" stroke="#d9d9d9" stroke-width="2"/>
+          <circle cx="210" cy="70" r="13" fill="#fff" stroke="#d9d9d9" stroke-width="2"/>
+        </g>
+        <!-- колокольчик на шее -->
+        <circle cx="134" cy="200" r="11" fill="#ffd23f" stroke="#b87700" stroke-width="2.5"/>
+        <path d="M126 202 L142 202" stroke="#b87700" stroke-width="2"/>
+        <circle cx="134" cy="207" r="2.5" fill="#b87700"/>
+      </svg>
+    </div>
+  </section>
+
+  <main class="panel">
+    <div class="name-wrap">
+      <label for="visitorName">✍️ КАК ТЕБЯ ЗОВУТ? (необязательно, но козе приятно)</label>
+      <input id="visitorName" maxlength="40" autocomplete="given-name" placeholder="Например, Александр">
+    </div>
+    <div class="tabs" role="tablist" aria-label="Выбор режима">
+      <button class="tab active" data-mode="greeting" role="tab" aria-selected="true">🎄 Поздравление</button>
+      <button class="tab" data-mode="prediction" role="tab" aria-selected="false">🔮 Смешное предсказание</button>
+      <button class="tab" data-mode="gift" role="tab" aria-selected="false">🎁 Подарок другу</button>
+    </div>
+    <div class="game">
+      <div class="wheel-area" id="wheelArea">
+        <div class="lights" id="wheelLights" aria-hidden="true"></div>
+        <div class="pointer" aria-hidden="true"><span class="pointer-hat">🎅</span><span class="pointer-tip"></span></div>
+        <canvas id="wheel" width="700" height="700" aria-label="Колесо новогодней рулетки"></canvas>
+        <div class="wheel-center">🐐</div>
+      </div>
+      <div class="controls">
+        <h2 id="modeTitle">Твоё новогоднее поздравление</h2>
+        <p id="modeDescription">Пусть коза выберет для тебя пожелание на весь год. Готовься принимать подарки судьбы!</p>
+        <button class="spin" id="spinBtn">МУ-У-У! КРУТИТЬ</button>
+        <p class="hint">🔊 Включи звук: при нажатии коза бекнет, а потом ещё и промычит от удовольствия.</p>
+      </div>
+    </div>
+    <section class="result" id="result" aria-live="polite">
+      <div class="tag" id="resultTag">ТВОЙ РЕЗУЛЬТАТ</div>
+      <h3 id="resultTitle"></h3>
+      <p id="resultText"></p>
+      <div class="result-actions">
+        <button class="small-btn" id="copyBtn">⧉ Скопировать результат</button>
+        <button class="small-btn" id="againBtn">↻ Крутить ещё</button>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    ❄️ Снег падает, мандарины чистятся, коза бекает и иногда мычит. ❄️<br>
+    <strong>НОВОГОДНЯЯ КОЗО-РУЛЕТКА 2027</strong> · Сделано с праздничным настроением и чувством юмора
+    <div class="credits"><span class="credits-label">🐐 Разработка сайта 🎄</span><span class="credits-name">Тихои&amp;Полина corporation!!!</span></div>
+  </footer>
+</div>
+<div class="toast" id="toast"></div>
+<!-- Коза бегает по экрану, подпрыгивает и меняет выражение мордочки -->
+<div id="goat-runner" aria-hidden="true">
+ <svg viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="100" cy="140" rx="70" ry="45" fill="#f5e6d3" stroke="#d4a373" stroke-width="4"/>
+  <circle cx="100" cy="70" r="48" fill="#f5e6d3" stroke="#d4a373" stroke-width="4"/>
+  <path d="M70 40 Q60 10 80 25 M130 40 Q140 10 120 25" fill="none" stroke="#a67c52" stroke-width="8" stroke-linecap="round"/>
+  <path d="M55 60 Q30 50 50 80 M145 60 Q170 50 150 80" fill="#f5e6d3" stroke="#d4a373" stroke-width="3"/>
+  <path d="M58 36 Q80 -6 124 2 Q140 14 132 30 Z" fill="#e63946" stroke="#9c1c28" stroke-width="3"/>
+  <rect x="52" y="26" width="84" height="14" rx="7" fill="#fff" stroke="#ddd" stroke-width="2"/>
+  <circle cx="136" cy="8" r="9" fill="#fff" stroke="#ddd" stroke-width="2"/>
+  <path d="M48 104 Q100 124 152 104 L154 116 Q100 136 46 116 Z" fill="#e63946"/>
+  <g id="goat-eyes"><circle cx="80" cy="65" r="8" fill="#333"/><circle cx="120" cy="65" r="8" fill="#333"/><circle cx="82" cy="63" r="2.5" fill="#fff"/><circle cx="122" cy="63" r="2.5" fill="#fff"/></g>
+  <g id="goat-mouth"><path d="M85 90 Q100 105 115 90" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round"/></g>
+  <g fill="none" stroke="#d4a373" stroke-width="7" stroke-linecap="round">
+   <path class="goat-leg" d="M75 175 L70 210"/><path class="goat-leg" d="M95 180 L100 215"/><path class="goat-leg" d="M125 175 L130 210"/><path class="goat-leg" d="M105 180 L100 215"/>
+  </g>
+ </svg>
+</div>
+
+<script>
+const greetings = [
+["Год исполнения желаний!","Пусть всё, о чём ты мечтал, наконец перестанет быть пунктом в списке желаний и станет реальностью!"],
+["Финансовое чудо!","Пусть деньги приходят чаще, чем уведомления о скидках!"],
+["Год любви!","Пусть рядом будут люди, с которыми тепло даже в самые холодные дни."],
+["Год побед!","Пусть твои достижения заставляют окружающих спрашивать: «Как ты это сделал?»"],
+["Год путешествий!","Пусть чемодан чаще видит аэропорт, чем шкаф!"],
+["Год удачи!","Пусть даже случайности работают исключительно в твою пользу!"],
+["Год уюта!","Пусть дома всегда ждут тепло, вкусная еда и люди, которых хочется обнять."],
+["Год больших возможностей!","Пусть каждая смелая идея превращается в успешный проект!"],
+["Год удовольствий!","Пусть поводов для праздника будет столько, что придётся покупать дополнительную ёлку!"],
+["Благословение Козы!","Пусть рога неприятностей останутся в прошлом, а в новом году тебя ждут только подарки!"]
+];
+const predictions = [
+["Денежный прогноз","Коза сказала: в этом году ты разбогатеешь! Правда, пока не уточнила — в какой валюте и за чей счёт."],
+["Крупная сумма","Тебя ждёт крупная сумма денег. Но сначала придётся найти чек от покупки, которую ты уже забыл."],
+["Фитнес-план","Звёзды обещают похудение. Но звёзды не знают, что ты умеешь готовить."],
+["Карьерный взлёт","Тебя ждёт карьерный рост. Возможно, просто придётся работать стоя."],
+["Судьбоносная встреча","В этом году ты встретишь свою судьбу. Не забудь хотя бы расчесаться."],
+["Автомобильная удача","Скоро у тебя появится новая машина. Пока не твоя, но ты будешь часто её видеть."],
+["Семейная идиллия","Твой диван будет скучать. Ты проведёшь с ним столько времени, что пора оформлять брак."],
+["Финансовая липучка","Деньги будут липнуть к рукам. Особенно когда будешь считать чужую зарплату."],
+["Вечеринка года","Тебя ждёт незабываемая вечеринка. Некоторые моменты лучше так и оставить незабываемыми для остальных."],
+["Важное сообщение","Тебя ждёт важное сообщение. Скорее всего, опять доставка еды."],
+["Отпуск мечты","Отпуск состоится! Главное — убедить начальника, что ты не просто вышел покурить."],
+["Возвращение пропажи","Ты найдёшь то, что давно потерял. Второй носок наконец вернётся домой!"],
+["Козий дуэт","В этом году ты будешь мычать от счастья. Коза уже репетирует дуэт."],
+["Чистая карма","Все твои проблемы исчезнут. Но сначала нужно убрать квартиру."],
+["Бухгалтерская магия","Тебе улыбнётся финансовая удача. Не пугайся, это бухгалтер."],
+["Подарок судьбы","Тебя ждёт дорогой подарок. Возможно, это будет пакет с пакетами от родственников."],
+["Спортивный характер","Ты станешь спортивным человеком. Уже купленная форма начинает терять надежду."],
+["Большое начальство","В этом году ты станешь начальником. Хотя бы над пультом от телевизора."],
+["Интеллект на максимум","Твой интеллект выйдет на новый уровень. Но пароль от Wi-Fi всё равно придётся спрашивать."],
+["Просветление","К концу года ты достигнешь просветления. Или просто забудешь, зачем зашёл на кухню."]
+];
+const $=s=>document.querySelector(s);
+const canvas=$("#wheel"),ctx=canvas.getContext("2d");
+let mode="greeting",rotation=0,busy=false,lastResult=null,audioCtx=null,musicOn=false,musicTimer=null,musicMaster=null,nextMusicTime=0,musicStep=0;
+const palette=["#e63946","#1f9d55","#f4a300","#2f6fd6","#c2255c","#7b4fd1","#ff7a1a","#0f9b8e"];
+const reduceMotion=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function items(){return mode==="greeting"?greetings:mode==="prediction"?predictions:giftIdeas}
+function drawWheel(){
+ const arr=items(),n=arr.length,c=350,r=320,step=Math.PI*2/n;
+ ctx.clearRect(0,0,700,700);
+ ctx.save();ctx.translate(c,c);ctx.rotate(rotation);
+ arr.forEach((it,i)=>{
+  const a=-Math.PI/2+i*step;
+  ctx.beginPath();ctx.moveTo(0,0);ctx.arc(0,0,r,a,a+step);ctx.closePath();
+  ctx.fillStyle=palette[i%palette.length];
+  if(i===n-1&&n%palette.length===1)ctx.fillStyle=palette[1];
+  ctx.fill();
+  ctx.strokeStyle="#fff7e0";ctx.lineWidth=5;ctx.stroke();
+  ctx.save();ctx.rotate(a+step/2);ctx.textAlign="right";ctx.fillStyle="#fffdf2";
+  ctx.shadowColor="#0006";ctx.shadowBlur=4;
+  ctx.font=n>15?"bold 18px 'Comic Sans MS','Comic Relief',sans-serif":"bold 22px 'Comic Sans MS','Comic Relief',sans-serif";
+  let label=mode==="gift"?it[0]+" "+it[1]:it[0];if(label.length>21)label=label.slice(0,19)+"…";
+  ctx.fillText(label,r-24,7);ctx.restore();
+ });
+ ctx.beginPath();ctx.arc(0,0,r+4,0,Math.PI*2);ctx.strokeStyle="#fff7e0";ctx.lineWidth=12;ctx.stroke();
+ ctx.restore();
+}
+function setMode(next){
+ if(busy)return;mode=next;
+ document.querySelectorAll(".tab").forEach(b=>{let active=b.dataset.mode===mode;b.classList.toggle("active",active);b.setAttribute("aria-selected",active)});
+ $("#modeTitle").textContent=mode==="greeting"?"Твоё новогоднее поздравление":mode==="prediction"?"Твоё смешное предсказание":"Подарок для друга";
+ $("#modeDescription").textContent=mode==="greeting"?"Пусть коза выберет для тебя пожелание на весь год. Готовься принимать подарки судьбы!":mode==="prediction"?"Узнай, какие невероятные события приготовила тебе коза. За точность не ручаемся!":"Введи своё имя и крути колесо — коза случайно выберет одну из 20 идей подарка другу!";
+ $("#spinBtn").textContent=mode==="gift"?"🐐 ВЫБРАТЬ ПОДАРОК":"МУ-У-У! КРУТИТЬ";
+ $("#result").classList.remove("show");drawWheel();
+ goatSay(mode==="greeting"?"Поздравления у меня самые тёплые, как батарея в январе! 🎄":mode==="prediction"?"Предсказания смешные. Обижаться запрещено, это официально! 🔮":"Подарок другу? Отлично, а мне — капусту! 🎁");
+ if(!busy)bellDing(.5);
+}
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.mode)));
+function getAudio(){if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==="suspended")audioCtx.resume();return audioCtx}
+function tone(freq,duration,type="sine",vol=.08,delay=0){
+ const a=getAudio(),o=a.createOscillator(),g=a.createGain();o.type=type;o.frequency.value=freq;g.gain.setValueAtTime(.0001,a.currentTime+delay);g.gain.exponentialRampToValueAtTime(vol,a.currentTime+delay+.02);g.gain.exponentialRampToValueAtTime(.0001,a.currentTime+delay+duration);o.connect(g);g.connect(a.destination);o.start(a.currentTime+delay);o.stop(a.currentTime+delay+duration+.03);
+}
+function moo(){
+ const a=getAudio(),o=a.createOscillator(),g=a.createGain(),filter=a.createBiquadFilter();
+ o.type="sawtooth";o.frequency.setValueAtTime(115,a.currentTime);o.frequency.exponentialRampToValueAtTime(72,a.currentTime+.48);o.frequency.exponentialRampToValueAtTime(95,a.currentTime+.95);
+ filter.type="lowpass";filter.frequency.value=420;g.gain.setValueAtTime(.0001,a.currentTime);g.gain.exponentialRampToValueAtTime(.19,a.currentTime+.08);g.gain.setValueAtTime(.16,a.currentTime+.55);g.gain.exponentialRampToValueAtTime(.0001,a.currentTime+1.12);
+ o.connect(filter);filter.connect(g);g.connect(a.destination);o.start();o.stop(a.currentTime+1.15);
+ tone(620,.12,"triangle",.04,.05);
+}
+function jingle(){
+ [659,784,988,784,880,1046,988].forEach((f,i)=>tone(f,.28,"sine",.035,i*.19));
+}
+// Фоновая новогодняя мелодия — отдельный оригинальный WAV, повторяется по кругу.
+const bgMusic=$("#bgMusic"),spinSound=$("#spinSound");
+bgMusic.volume=.38;spinSound.volume=.78;
+function musicButton(on){const b=$("#musicBtn");b.textContent=on?"♫ Выключить музыку":"♫ Включить музыку";const eq=document.createElement("span");eq.className="eq";eq.setAttribute("aria-hidden","true");eq.innerHTML="<i></i><i></i><i></i>";b.appendChild(eq);b.setAttribute("aria-pressed",String(on));}
+async function startBackgroundMusic(){
+ try{await bgMusic.play();musicButton(true);return true;}
+ catch(err){musicButton(false);console.info("Браузер заблокировал autoplay со звуком; музыка запустится после первого действия пользователя.");return false;}
+}
+async function toggleMusic(){
+ if(!bgMusic.paused){bgMusic.pause();musicButton(false);return;}
+ try{await bgMusic.play();musicButton(true);}
+ catch(err){musicButton(false);toast("Разреши воспроизведение звука в браузере и нажми ещё раз.");console.error(err);}
+}
+function playSpinSound(){try{spinSound.pause();spinSound.currentTime=0;const p=spinSound.play();if(p&&p.catch)p.catch(e=>console.info("Goat bleat blocked",e));}catch(e){console.info(e);}}
+$("#musicBtn").addEventListener("click",toggleMusic);
+bgMusic.addEventListener("error",()=>{musicButton(false);console.error("Не удалось загрузить /newyear-music.wav");});
+spinSound.addEventListener("error",()=>console.error("Не удалось загрузить /goat-bleat.wav"));
+// Пытаемся включить музыку сразу при загрузке. Если браузер запрещает autoplay,
+// запускаем её при первом клике/касании/нажатии клавиши без дополнительного шага.
+window.addEventListener("load",()=>{startBackgroundMusic();},{once:true});
+const unlockMusic=(e)=>{if(e&&e.target&&e.target.closest&&e.target.closest("#musicBtn"))return;if(bgMusic.paused)startBackgroundMusic();};
+["pointerdown","keydown","touchstart"].forEach(ev=>window.addEventListener(ev,unlockMusic,{once:true,passive:true}));
+function confetti(){
+ if(reduceMotion)return;
+ const treats=["🍊","🍬","⭐","🎁","❄️","🐐"];
+ for(let i=0;i<95;i++){let e=document.createElement("i");const emoji=i%4===3;e.className="confetti "+(emoji?"emoji":"rect");if(emoji)e.textContent=treats[i%treats.length];else e.style.background=["#e63946","#ffd23f","#1f9d55","#ffffff","#ff6fae","#2f6fd6"][i%6];
+  e.style.left=Math.random()*100+"vw";e.style.animationDuration=(2.4+Math.random()*1.6)+"s";e.style.animationDelay=Math.random()*.7+"s";e.style.setProperty("--dx",(Math.random()*120-60)+"px");e.style.setProperty("--rot",(Math.random()*1000-500)+"deg");e.style.transform="rotate("+Math.floor(Math.random()*180)+"deg)";document.body.appendChild(e);setTimeout(()=>e.remove(),5000)}
+}
+function toast(msg){const t=$("#toast");t.textContent=msg;t.style.display="block";clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.style.display="none",2600)}
+// ВРЕМЕННО: уведомления в Telegram напрямую из браузера, если страница открыта без сервера
+// (например, двойным щелчком по index.html). Токен в коде страницы виден любому посетителю.
+const TG_BOT_TOKEN="8902825210:AAHqEvjDKvL6tB1GDeEGvgXDL-6FeNIJG2o";
+const TG_CHAT_ID="5281786262";
+function tgEscape(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+function tgSafe(s,max){return String(s||"").replace(/[<>]/g,"").slice(0,max)}
+function telegramText(input){
+ // Тот же текст, что отправляет server.js
+ if(input.type==="gift"){
+  const item={name:tgSafe(input.name,40)||"Не указано",gift:tgSafe(input.gift,120),emoji:tgSafe(input.emoji,8),createdAt:new Date().toISOString()};
+  return ["🐐 <b>КОЗО-РУЛЕТКА 2027</b>","","🎁 <b>Новая идея подарка другу!</b>","👤 Участник: "+tgEscape(item.name),"🎀 Выбор: "+tgEscape((item.emoji||"🎁")+" "+item.gift),"🕒 "+new Date(item.createdAt).toLocaleString("ru-RU",{timeZone:"Europe/Minsk"})].join("\n");
+ }
+ const item={name:tgSafe(input.name,40)||"Не указано",mode:tgSafe(input.mode,40),title:tgSafe(input.title,120),body:tgSafe(input.body,700),createdAt:new Date().toISOString()};
+ return ["🐐 <b>КОЗО-РУЛЕТКА 2027</b>","","🎉 <b>Новое вращение!</b>","👤 Участник: "+tgEscape(item.name),"🎰 Режим: "+tgEscape(item.mode),"✨ <b>"+tgEscape(item.title)+"</b>",tgEscape(item.body),"🕒 "+new Date(item.createdAt).toLocaleString("ru-RU",{timeZone:"Europe/Minsk"})].join("\n");
+}
+async function sendTelegramDirect(data){
+ try{
+  const res=await fetch("https://api.telegram.org/bot"+TG_BOT_TOKEN+"/sendMessage",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({chat_id:TG_CHAT_ID,text:telegramText(data),parse_mode:"HTML",disable_web_page_preview:true})});
+  return res.ok;
+ }catch(e){console.info("Не удалось отправить уведомление в Telegram из браузера.");return false}
+}
+async function sendTelegram(data){
+ // Через сервер: уведомление отправляет server.js, браузер второй раз не шлёт.
+ if(location.protocol==="http:"||location.protocol==="https:"){
+  try{
+   const res=await fetch("/api/result",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)});
+   if(res.ok)return true;
+   if(res.status!==404&&res.status!==405&&res.status!==501)throw new Error("server");
+   // Сервер есть, но API нет (статический хостинг) — отправляем из браузера.
+  }catch(e){console.info("Сервер уведомлений недоступен, отправляю в Telegram из браузера.");return sendTelegramDirect(data)}
+ }
+ return sendTelegramDirect(data);
+}
+async function spin(){
+ if(busy)return;busy=true;$("#spinBtn").disabled=true;$("#result").classList.remove("show");
+ playSpinSound();
+ onSpinStart();
+ const arr=items(),index=Math.floor(Math.random()*arr.length),n=arr.length,step=2*Math.PI/n;
+ // Pointer at top. Rotate selected sector center to -90 degrees.
+ const current=((rotation%(Math.PI*2))+Math.PI*2)%(Math.PI*2);
+ const targetNorm=((Math.PI*2-(index+.5)*step)%(Math.PI*2)+Math.PI*2)%(Math.PI*2);
+ const delta=(targetNorm-current+Math.PI*2)%(Math.PI*2);
+ const start=rotation,total=delta+Math.PI*2*(5+Math.floor(Math.random()*3)),duration=4800,begin=performance.now();
+ let lastTickSector=Math.floor(start/step);
+ function frame(now){let t=Math.min(1,(now-begin)/duration),ease=1-Math.pow(1-t,4);rotation=start+total*ease;drawWheel();
+  const sec=Math.floor(rotation/step);if(sec!==lastTickSector){lastTickSector=sec;tick(1-t*.6)}
+  if(t<1)requestAnimationFrame(frame);else finish(index)}
+ requestAnimationFrame(frame);
+}
+async function finish(index){
+ const selected=items()[index],name=$("#visitorName").value.trim().slice(0,40);
+ if(mode==="gift"){
+  const [emoji,title]=selected;lastResult={mode,title,body:"Коза выбрала эту идею в подарок твоему другу!",name,emoji};
+  $("#resultTag").textContent="КОЗА ВЫБРАЛА ПОДАРОК";
+  $("#resultTitle").textContent=emoji+" "+title;
+  $("#resultText").textContent=lastResult.body;
+  const ok=await sendTelegram({type:"gift",name:name||"Не указано",gift:title,emoji,createdAt:new Date().toISOString()});
+  if(!ok)console.info("Для Telegram уведомлений настройте .env на сервере.");
+ }else{
+  const [title,body]=selected;lastResult={mode,title,body,name};
+  $("#resultTag").textContent=mode==="greeting"?"ТВОЁ НОВОГОДНЕЕ ПОЗДРАВЛЕНИЕ":"ПРЕДСКАЗАНИЕ ОТ КОЗЫ";
+  $("#resultTitle").textContent=(name?name+", ":"")+title;
+  $("#resultText").textContent=body;
+  await sendTelegram({name:name||"Не указано",mode:mode==="greeting"?"Поздравление":"Смешное предсказание",title,body,createdAt:new Date().toISOString()});
+ }
+ $("#result").classList.add("show");jingle();confetti();
+ onSpinEnd();
+ busy=false;$("#spinBtn").disabled=false;
+}
+$("#spinBtn").addEventListener("click",spin);
+$("#againBtn").addEventListener("click",spin);
+$("#copyBtn").addEventListener("click",async()=>{
+ if(!lastResult)return;const text=(lastResult.name?lastResult.name+", ":"")+(lastResult.emoji?lastResult.emoji+" ":"")+lastResult.title+"\n"+lastResult.body+"\n🐐 Козо-Рулетка 2027";
+ try{await navigator.clipboard.writeText(text);toast("Результат скопирован! Можно хвастаться 🐐")}catch(e){toast("Не удалось скопировать — выдели текст вручную")}
+});
+const giftIdeas = [
+ ["🎧","Беспроводные наушники"],["☕","Термокружка для кофе"],["🧦","Набор забавных носков"],["🔋","Пауэрбанк"],
+ ["🎲","Настольная игра"],["📚","Книга по интересам"],["🪴","Комнатное растение"],["🍫","Коробка хорошего шоколада"],
+ ["🧣","Тёплый шарф"],["🧴","Набор ухода"],["🎟️","Билеты на концерт"],["🍕","Сертификат на ужин"],
+ ["🧩","Большой пазл"],["🥤","Стильная бутылка для воды"],["🕯️","Ароматическая свеча"],["🎒","Городской рюкзак"],
+ ["🕹️","Геймпад или игровой аксессуар"],["📸","Мгновенная фотокамера"],["🧁","Набор любимых сладостей"],["🎁","Подарочный сертификат"]
+];
+function makeSnow(){const box=$("#snow");const treats=["❄","❅","·","🍊","🍬"];for(let i=0;i<70;i++){const f=document.createElement("span");const s=treats[Math.floor(Math.random()*treats.length)];f.className="flake"+(s==="🍊"||s==="🍬"?" treat":"");f.textContent=s;f.style.left=Math.random()*100+"%";f.style.fontSize=(s==="🍊"||s==="🍬"?14+Math.random()*8:8+Math.random()*15)+"px";if(s==="🍊"||s==="🍬")f.style.opacity=.75;f.style.setProperty("--dx",(Math.random()*90-30)+"px");f.style.animationDuration=(7+Math.random()*13)+"s";f.style.animationDelay=(-Math.random()*18)+"s";box.appendChild(f)}}
+makeSnow();drawWheel();
+</script>
+
+<script>
+(()=>{
+ const eyes=document.getElementById('goat-eyes');
+ const mouth=document.getElementById('goat-mouth');
+ if(!eyes||!mouth)return;
+ const faces=[
+  {eyes:'<circle cx="80" cy="65" r="8" fill="#333"/><circle cx="120" cy="65" r="8" fill="#333"/><circle cx="82" cy="63" r="2.5" fill="#fff"/><circle cx="122" cy="63" r="2.5" fill="#fff"/>',mouth:'<path d="M85 90 Q100 105 115 90" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round"/>'},
+  {eyes:'<circle cx="80" cy="65" r="8" fill="#333"/><circle cx="120" cy="65" r="8" fill="#333"/><circle cx="82" cy="63" r="2.5" fill="#fff"/><circle cx="122" cy="63" r="2.5" fill="#fff"/>',mouth:'<path d="M80 88 Q100 115 120 88" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round"/>'},
+  {eyes:'<circle cx="80" cy="65" r="8" fill="#333"/><circle cx="120" cy="65" r="8" fill="#333"/><circle cx="82" cy="63" r="2.5" fill="#fff"/><circle cx="122" cy="63" r="2.5" fill="#fff"/>',mouth:'<path d="M85 90 Q100 100 115 90" fill="none" stroke="#333" stroke-width="3"/><ellipse cx="100" cy="100" rx="6" ry="10" fill="#ff6b6b"/>'},
+  {eyes:'<circle cx="80" cy="62" r="10" fill="#333"/><circle cx="120" cy="62" r="10" fill="#333"/><circle cx="82" cy="60" r="3" fill="#fff"/><circle cx="122" cy="60" r="3" fill="#fff"/>',mouth:'<ellipse cx="100" cy="95" rx="10" ry="12" fill="none" stroke="#333" stroke-width="3"/>'},
+  {eyes:'<path d="M72 62 L88 68 M128 62 L112 68" stroke="#333" stroke-width="4" stroke-linecap="round"/>',mouth:'<path d="M85 95 Q100 85 115 95" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round"/>'},
+  {eyes:'<path d="M72 65 Q80 72 88 65 M112 65 Q120 72 128 65" fill="none" stroke="#333" stroke-width="4" stroke-linecap="round"/>',mouth:'<path d="M80 88 Q100 120 120 88" fill="#ff6b6b" stroke="#333" stroke-width="2"/>'}
+ ];
+ function changeGoatFace(){const face=faces[Math.floor(Math.random()*faces.length)];eyes.innerHTML=face.eyes;mouth.innerHTML=face.mouth;setTimeout(changeGoatFace,1500+Math.random()*1500);}
+ setTimeout(changeGoatFace,1000);
+})();
+</script>
+
+<script>
+/* ===== Праздничные эффекты и звуки (не влияют на логику рулетки) ===== */
+(function(){
+ const reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+ // Гирлянда
+ const garland=document.getElementById("garland");
+ const colors=["#ff3b4e","#ffd23f","#3ddc84","#4ea8ff","#ff7ad1","#ff9f1c"];
+ function buildGarland(){
+  garland.querySelectorAll(".bulb").forEach(b=>b.remove());
+  const w=window.innerWidth,n=Math.max(8,Math.round(w/52));
+  for(let i=0;i<n;i++){
+   const b=document.createElement("span");b.className="bulb";
+   const x=(i+.5)/n*w;const t=((i+.5)%1);
+   const y=8+16*Math.abs(Math.sin(Math.PI*((i+.5)/ (w/125) )));
+   b.style.left=(x-8)+"px";b.style.top=y+"px";
+   b.style.background=colors[i%colors.length];b.style.color=colors[i%colors.length];
+   b.style.animationDelay=(-Math.random()*3)+"s, "+(-(i%3)*.4)+"s";
+   garland.appendChild(b);
+  }
+ }
+ buildGarland();window.addEventListener("resize",buildGarland);
+
+ // Лампочки вокруг колеса
+ const lights=document.getElementById("wheelLights");
+ for(let i=0;i<20;i++){const l=document.createElement("i");const a=i/20*Math.PI*2;l.style.transform="translate("+Math.round(Math.cos(a)*1000)/10+"%,"+Math.round(Math.sin(a)*1000)/10+"%)";l.style.left="calc(50% + "+(Math.cos(a)*47.2)+"%)";l.style.top="calc(50% + "+(Math.sin(a)*47.2)+"%)";l.style.transform="";l.style.animationDelay=(i%2?-.4:0)+"s";if(i%3===0)l.style.background="#ff6b7a",l.style.boxShadow="0 0 8px 3px #ff8a95";else if(i%3===1)l.style.background="#8dffb8",l.style.boxShadow="0 0 8px 3px #8dffb8";lights.appendChild(l);}
+
+ // Реплики козы
+ const bubble=document.getElementById("goatBubble"),mascot=document.getElementById("mascot"),mouth=document.getElementById("mascotMouth");
+ const idleLines=["Привет! Я коза-предсказательница. Жми «Крутить»! 🐐","Я съела список желаний. Теперь всё сбудется… наверное.","Мандарины — это не еда, это новогодняя валюта! 🍊","Бе-е-е! Ой, то есть с наступающим!","Не бойся, я бодаю только плохие новости.","Шапка Санты мне великовата, зато настроение — огромное! 🎅"];
+ const spinLines=["Бе-е-е-е! Кручу-верчу, удачу получить хочу! 🌀","Держись за рога, сейчас завертится!","Колесо крутится, судьба нервничает…","Му-у-у… нет, это корова. Я бекаю! Бе-е-е!"];
+ const winLines={greeting:"Получай поздравление, с пылу с жару! 🎄",prediction:"Ха-ха! Ну и предсказание тебе выпало! 😂",gift:"Друг будет в восторге. Или сделает вид! 🎁"};
+ let idleTimer=null,lastLine="";
+ window.goatSay=function(text){if(!bubble)return;bubble.textContent=text;bubble.classList.remove("pop");void bubble.offsetWidth;bubble.classList.add("pop");};
+ function idleTalk(){if(!busy&&mascot&&!mascot.classList.contains("win")){let l;do{l=idleLines[Math.floor(Math.random()*idleLines.length)]}while(l===lastLine);lastLine=l;goatSay(l);}idleTimer=setTimeout(idleTalk,6500+Math.random()*3000);}
+ idleTimer=setTimeout(idleTalk,6000);
+ // моргание
+ if(!reduce){setInterval(()=>{document.querySelectorAll(".mascot .lids").forEach(l=>{l.setAttribute("height","28");setTimeout(()=>l.setAttribute("height","0"),140)})},3800);}
+
+ // Новогодние звуки через Web Audio
+ function bell(freq,delay,vol,dur){
+  const a=getAudio(),t=a.currentTime+delay;
+  [[1,1],[2.0,.35],[2.76,.22],[5.4,.08]].forEach(([m,v])=>{const o=a.createOscillator(),g=a.createGain();o.type="sine";o.frequency.value=freq*m;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol*v,t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g);g.connect(a.destination);o.start(t);o.stop(t+dur+.05);});
+ }
+ window.bellDing=function(vol){try{bell(1318,0,.05*(vol||1),.7);bell(1760,.12,.04*(vol||1),.8);}catch(e){}};
+ let lastTick=0;
+ window.tick=function(speed){const now=performance.now();if(now-lastTick<45)return;lastTick=now;try{const a=getAudio(),t=a.currentTime;const o=a.createOscillator(),g=a.createGain();o.type="square";o.frequency.setValueAtTime(1800+Math.random()*300,t);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.025*Math.max(.3,speed||1),t+.003);g.gain.exponentialRampToValueAtTime(.0001,t+.05);o.connect(g);g.connect(a.destination);o.start(t);o.stop(t+.07);}catch(e){}};
+ function sleighBells(delay){for(let i=0;i<10;i++)bell([2093,2637,2349,2794][i%4],delay+i*.09,.018,.25);}
+ function fanfare(){
+  try{
+   const notes=[[523,.0],[659,.13],[784,.26],[1046,.39],[784,.62],[1046,.75]];
+   notes.forEach(([f,d])=>{tone(f,.32,"triangle",.07,d);tone(f*2,.25,"sine",.025,d);});
+   [523,659,784,1046].forEach(f=>tone(f,1.1,"triangle",.045,1.05));
+   [1318,1568,2093,2637].forEach((f,i)=>bell(f,1.1+i*.1,.035,1.2));
+   sleighBells(.1);
+  }catch(e){}
+ }
+
+ window.onSpinStart=function(){
+  const area=document.getElementById("wheelArea");area.classList.add("spinning");
+  mascot.classList.remove("win");mascot.classList.add("spinning");
+  goatSay(spinLines[Math.floor(Math.random()*spinLines.length)]);
+  // Беканье из goat-bleat.wav уже запущено; добавляем мычание, когда беканье заканчивается.
+  setTimeout(()=>{try{moo()}catch(e){}},1500);
+  try{sleighBells(0)}catch(e){}
+ };
+ window.onSpinEnd=function(){
+  document.getElementById("wheelArea").classList.remove("spinning");
+  mascot.classList.remove("spinning");mascot.classList.add("win");
+  goatSay(winLines[mode]||"Ура! 🎉");
+  if(mouth)mouth.innerHTML='<path d="M112 156 Q130 180 148 156 Z" fill="#c0392b" stroke="#3b2a22" stroke-width="3" stroke-linejoin="round"/>';
+  setTimeout(()=>{mascot.classList.remove("win");if(mouth)mouth.innerHTML='<path d="M116 158 Q130 172 144 158" fill="none" stroke="#3b2a22" stroke-width="3.5" stroke-linecap="round"/>';},2200);
+  fanfare();
+  fireworks();
+  setTimeout(()=>{const r=document.getElementById("result");if(r&&window.innerWidth<=760)r.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"});},150);
+ };
+
+ // Салют
+ const fw=document.getElementById("fireworks"),fx=fw.getContext("2d");
+ let parts=[],fwRunning=false;
+ function sizeFw(){const d=Math.min(window.devicePixelRatio||1,2);fw.width=innerWidth*d;fw.height=innerHeight*d;fx.setTransform(d,0,0,d,0,0);}
+ sizeFw();window.addEventListener("resize",sizeFw);
+ const fwColors=["#ffd23f","#ff4d5e","#5dff9b","#6db8ff","#ff8ad8","#ffffff","#ff9f1c"];
+ function burst(x,y,color){
+  const n=46+Math.floor(Math.random()*20),shape=Math.random()<.25;
+  for(let i=0;i<n;i++){const a=shape?0:Math.random()*Math.PI*2,sp=shape?0:1.5+Math.random()*4.5;
+   let vx=Math.cos(a)*sp,vy=Math.sin(a)*sp;
+   if(shape){const k=i/n*Math.PI*2;const r=Math.abs(Math.sin(2*k))*3+1.2;vx=Math.cos(k)*r*1.3;vy=Math.sin(k)*r*1.3;}
+   parts.push({x,y,vx,vy,life:1,decay:.008+Math.random()*.01,color:Math.random()<.2?"#fff":color,size:2+Math.random()*2.5});}
+  try{const a=getAudio(),t=a.currentTime;const len=a.sampleRate*.5,buf=a.createBuffer(1,len,a.sampleRate),d=buf.getChannelData(0);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,2.2);const s=a.createBufferSource(),g=a.createGain(),f=a.createBiquadFilter();s.buffer=buf;f.type="lowpass";f.frequency.value=900;g.gain.value=.12;s.connect(f);f.connect(g);g.connect(a.destination);s.start(t);}catch(e){}
+ }
+ function fwLoop(){
+  fx.clearRect(0,0,innerWidth,innerHeight);
+  parts=parts.filter(p=>p.life>0);
+  for(const p of parts){p.vy+=.045;p.vx*=.985;p.vy*=.985;p.x+=p.vx;p.y+=p.vy;p.life-=p.decay;fx.globalAlpha=Math.max(0,p.life);fx.fillStyle=p.color;fx.beginPath();fx.arc(p.x,p.y,p.size,0,Math.PI*2);fx.fill();}
+  fx.globalAlpha=1;
+  if(parts.length){requestAnimationFrame(fwLoop);}else{fwRunning=false;fx.clearRect(0,0,innerWidth,innerHeight);}
+ }
+ function fireworks(){
+  if(reduce)return;
+  const W=innerWidth,H=innerHeight;
+  const spots=[[.18,.25],[.82,.22],[.5,.16],[.3,.4],[.72,.38]];
+  spots.forEach((s,i)=>setTimeout(()=>{burst(W*s[0]+(Math.random()*40-20),H*s[1]+(Math.random()*30-15),fwColors[Math.floor(Math.random()*fwColors.length)]);if(!fwRunning){fwRunning=true;requestAnimationFrame(fwLoop);}},i*330));
+ }
+})();
+</script>
+</body>
+</html>
